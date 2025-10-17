@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CrystalConcept</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{ --bg:#0f1724; --card:#0b1220; --accent:#7c3aed; --muted:#9aa4b2; --paper:#fffef8 }
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background:linear-gradient(180deg,#071022 0%, #071a2a 100%); color:#e6eef6; margin:0; padding:40px}
+    .wrap{max-width:960px;margin:0 auto}
+    header{display:flex;align-items:center;gap:18px}
+    .logo{width:86px;height:86px;border-radius:14px;background:linear-gradient(135deg,var(--accent),#2dd4bf);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 30px rgba(124,58,237,0.12)}
+    .logo h1{font-family:'Patrick Hand', cursive; font-size:28px; color:var(--paper); margin:0}
+    h2{font-family:'Patrick Hand', cursive; font-size:28px; margin:8px 0}
+    p.lead{color:var(--muted); margin-top:6px}
+
+    .notice{background:#2b0f13;border-left:6px solid #ff5c7c;padding:14px;border-radius:8px;color:#ffdbe0;margin:18px 0}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:20px}
+
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); padding:18px;border-radius:12px;box-shadow:0 6px 20px rgba(2,6,23,0.6);}
+    ul.clean{list-style:none;padding:0;margin:0}
+    li.feature{padding:10px 8px;border-radius:8px;margin-bottom:8px;background:linear-gradient(90deg, rgba(255,255,255,0.01), transparent);}
+    li.feature strong{display:block}
+    .sidebar{position:sticky;top:24px}
+    .muted{color:var(--muted);font-size:13px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#16a34a);color:white;text-decoration:none;font-weight:600}
+    footer{margin-top:28px;color:var(--muted);font-size:13px}
+    .handnote{font-family:'Patrick Hand', cursive;color:#fff6df;background:rgba(255,255,255,0.02);padding:8px;border-radius:8px;margin-top:10px}
+
+    @media(max-width:880px){.grid{grid-template-columns:1fr;}.logo{width:64px;height:64px}.sidebar{position:relative;top:auto}}
+  </style>
+</head>
+<body>
+  <div class="logo"><h1>Crystal</h1></div>
+          <div>
+            <h2>CrystalExecutor</h2>
+            <p class="lead">CrystalExecutor — Ахуенный Executor. Ниже перечислены функции в виде концепции и инструментов для ебательного улучшения навыков игрока.</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="notice">
+      <strong>Важно:</strong> <em>Мы Ебем сервера роблокса и других игр, и недавно начали делать читы,Executor'ы</em>
+    </div>
+
+    <div class="grid">
+      <main class="card">
+        <h3>Коротко — что это за Executor</h3>
+        <p class="muted">Этот Executor описывает набор функций в виде учебных/локальных инструментов. Ни одна из представленных функций не объясняет, как обходить защиту игр или атаковать серверы.</p>
+
+        <section>
+          <h3>1. Прицел</h3>
+          <ul class="clean">
+            <li class="feature"><strong>Aimbot </strong><span class="muted"> — демонстрация автоприцела в тренировочном режиме (только локально для отработки реакций).</span></li>
+            <li class="feature"><strong>Triggerbot </strong><span class="muted"> — модель автоматической реакции для симуляции ситуаций в офлайн‑режиме.</span></li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>2. Информация о противнике</h3>
+          <ul class="clean">
+            <li class="feature"><strong>ESP </strong><span class="muted"> — визуализация целей в тренировочном модуле для улучшения распознавания ситуаций.</span></li>
+            <li class="feature"><strong>Wallhack (демо)</strong><span class="muted"> — демонстрационный режим, показывающий логику определения видимости в обучающем симуляторе (не для сетевой игры).</span></li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>4. Движение и манёвры</h3>
+          <ul class="clean">
+            <li class="feature"><strong>Speed modifier </strong><span class="muted"> — изменение скорости в офлайн‑режиме для изучения физики перемещения.</span></li>
+            <li class="feature"><strong>Teleport (демо)</strong><span class="muted"> — телепортация в границах тренажёра (не используется в сетевых матчах).</span></li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>5. Удобства</h3>
+          <ul class="clean">
+            <li class="feature"><strong>Sound visualization</strong><span class="muted"> — перевод звуковых подсказок в визуальные индикаторы в обучающем модуле.</span></li>
+            <li class="feature"><strong>Team filter</strong><span class="muted"> — переключаемые слои отображения для практики на командные ситуации.</span></li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>6. Интерфейс и косметика</h3>
+          <ul class="clean">
+            <li class="feature"><strong>HUD tweaks</strong><span class="muted"> — настройка интерфейса для удобства в обучениях.</span></li>
+            <li class="feature"><strong>Cosmetic preview</strong><span class="muted"> — локальная замена внешнего вида в демонстрационных сценах (без влияния на сервер).</span></li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>7. Статистика</h3>
+          <ul class="clean">
+            <li class="feature"><strong>Stats overlay</strong><span class="muted"> — аналитика и отслеживание показателей в тренировках: точность, реакция, FPS.</span></li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>8. Организация</h3>
+          <ul class="clean">
+            <li class="feature"><strong>Profiles</strong><span class="muted"> — шаблоны настроек для разных режимов тренировки.</span></li>
+          </ul>
+        </section>
+
+        <div class="handnote">Нужна страница ещё более ебательной то пишите пока что только мне на Email.</div>
+      </main>
+
+      <aside class="sidebar">
+        <div class="card">
+          <h4>Запрещённые вещи (трахаем если попросят)</h4>
+          <ul class="muted">
+            <li><strong>Инструкции по взлому серверов,На Наши Читы</li>
+            <li>Инструменты для вывода серверов из строя</li>
+            <li>Анти‑скриншот/обход анти‑читов</li>
+            </strong>
+          </ul>
+<a href="https://drive.google.com/file/d/1oz9dIlDckHhBe2BFqyUhMPPEhiVF7u9T/view?usp=sharing" target="_blank">
+  <button><strong>Oткрыть Ссылку на Скачивание CrystalExecutor</strong></button>
+</a>
+  <style>
+
+
+          <p class="muted" style="margin-top:10px">Контакт:sayan.ten18@gmail.com</p>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h4>Коротко</h4>
+          <p class="muted"><strong>Ебейшая хуйня для ебли серверов роблокса.</strong></p>
+         
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      <p><strong>© CrystalExecutor — макет. Любое использование читов в сетевых играх нарушает правила. Этот сайт — только для демонстрации и тренировки.</strong></p>
+    </footer>
+  </div>
